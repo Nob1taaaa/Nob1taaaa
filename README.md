@@ -8,7 +8,7 @@
 
 *Turning ideas into intelligent products.*
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-Visit_My_Website-8B5CF6?style=for-the-badge&logo=vercel&logoColor=white)](https://harshitshahai.vercel.app)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit_My_Website-8B5CF6?style=for-the-badge&logo=vercel&logoColor=white)](https://harshitshah.dev)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/harshit-shah--)
 [![Instagram](https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/harshit_shah_0)
 
@@ -83,7 +83,7 @@ A student-focused platform that brings campus life into one place.
 
 ## 🌐 Find Me Online
 
-- 🌍 Portfolio: [harshitshahai.vercel.app](https://harshitshahai.vercel.app)
+- 🌍 Portfolio: [harshitshah.dev](https://harshitshah.dev)
 - 💼 LinkedIn: [Harshit Shah](https://www.linkedin.com/in/harshit-shah--)
 - 📸 Instagram: [@harshit_shah_0](https://www.instagram.com/harshit_shah_0)
 - 📧 Email: [harshit840hs@gmail.com](mailto:harshit840hs@gmail.com)
