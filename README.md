@@ -27,19 +27,25 @@ I'm a Computer Science and Engineering student who enjoys building AI-powered ap
 - 🤝 **Open to:** Hackathons, collaborations, and internship opportunities
 - 📍 **Based in:** India
 
-## 🌟 Featured Project
+## Featured work
 
-### 🎓 NIU Connect — Your Smart Campus
+| Project | Engineering focus | Live demo |
+| --- | --- | --- |
+| **Assist Ledger** | AI-assisted software delivery analytics, GitHub telemetry, and reproducible measurement experiments. | [Open application](https://assist-ledger-app.vercel.app/) |
+| **AI/ML Model Lab** | NLP, structured extraction, streaming assistants and multi-agent workflows. | [Open lab](https://aimlmodel.vercel.app/) |
+| **NIU Connect** | Campus events, lost and found, study groups and AI-powered student assistance. | [Open campus](https://niucampus.org/) |
 
-A student-focused platform that brings campus life into one place.
+Application source code is private; the live demos above are publicly accessible.
 
-- 📅 Campus events and announcements
-- 🔎 Lost and found
-- 📚 Study groups and study materials
-- 🤖 AI-powered campus assistance
-- 🧠 Smart study planning
+## Open-source contributions
 
-**🔗 Explore:** [niucampus.org](https://niucampus.org)
+- [System Design Primer · PR #1467](https://github.com/donnemartin/system-design-primer/pull/1467) — Corrected reversed query-cache arguments and added regression tests. Submitted upstream for review.
+- [cc-hooks · PR #25](https://github.com/basitalisandhu/cc-hooks/pull/25) — Redacted sensitive query values from HTTP diagnostics and added a regression test. Submitted upstream for review.
+
+## Public engineering resources
+
+- [AI Engineering Toolkit](https://github.com/Nob1taaaa/ai-engineering-toolkit) — Reusable AI engineering examples.
+- [AI Engineering Interview Notes](https://github.com/Nob1taaaa/ai-engineering-interview-notes) — Study notes on Transformers, AI agents and system design.
 
 ---
 
