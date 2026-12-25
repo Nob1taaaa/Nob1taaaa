@@ -9,6 +9,20 @@ I build AI-enabled software with an interest in agent reliability, retrieval, de
 
 ---
 
+## Featured project &nbsp; / &nbsp; Agent Reliability Lab
+
+**[Explore the runnable lab ↗](https://github.com/Nob1taaaa/ai-engineering-toolkit/tree/main/reliability-lab)** · [GitHub Actions ↗](https://github.com/Nob1taaaa/ai-engineering-toolkit/actions/runs/51764258619)
+
+A dependency-free Python fault-injection harness for agent tool calls: replay and deduplication, timeouts, cancellation, bounded retry, malformed responses, and uncertain side effects.
+
+| 14 scenarios | 22 regression tests | 140 repeated invariant checks |
+| :---: | :---: | :---: |
+| Offline failure simulation | Python 3.11 &amp; 3.12 CI passed | Per runtime |
+
+All scenarios use synthetic, local transports, not live MCP or LLM providers. [Read verification details ↗](https://github.com/Nob1taaaa/ai-engineering-toolkit/tree/main/reliability-lab#what-is-measured)
+
+---
+
 ## 01 &nbsp; / &nbsp; Open-source engineering
 
 **ClickHouse / Loom** · [Draft PR #6928 ↗](https://github.com/ClickHouse/loom/pull/6928)  
