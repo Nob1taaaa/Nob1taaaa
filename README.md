@@ -11,11 +11,13 @@ I build AI-enabled software with an interest in agent reliability, retrieval, de
 
 ## Featured project &nbsp; / &nbsp; Agent Reliability Lab
 
-**[Explore the runnable lab ↗](https://github.com/Nob1taaaa/ai-engineering-toolkit/tree/main/reliability-lab)** · [![Agent Reliability Lab CI](https://github.com/Nob1taaaa/ai-engineering-toolkit/actions/workflows/agent-reliability-lab.yml/badge.svg?branch=main)](https://github.com/Nob1taaaa/ai-engineering-toolkit/actions/workflows/agent-reliability-lab.yml) · [Verified main run ↗](https://github.com/Nob1taaaa/ai-engineering-toolkit/actions/runs/51764389085)
+**[Explore the runnable lab ↗](https://github.com/Nob1taaaa/ai-engineering-toolkit/tree/main/reliability-lab)** · [![Agent Reliability Lab CI](https://github.com/Nob1taaaa/ai-engineering-toolkit/actions/workflows/agent-reliability-lab.yml/badge.svg?branch=main)](https://github.com/Nob1taaaa/ai-engineering-toolkit/actions/workflows/agent-reliability-lab.yml) · [Verified CI run ↗](https://github.com/Nob1taaaa/ai-engineering-toolkit/actions/runs/51766199611)
 
 A dependency-free Python fault-injection harness for agent tool calls: replay and deduplication, timeouts, cancellation, bounded retry, malformed responses, and uncertain side effects.
 
-| 14 scenarios | 22 regression tests | 140 repeated invariant checks |
+**[Interactive Incident Workbench →](https://github.com/Nob1taaaa/ai-engineering-toolkit/tree/main/reliability-lab#interactive-incident-workbench)** &nbsp;·&nbsp; [Standalone evidence replay HTML ↓](https://github.com/Nob1taaaa/ai-engineering-toolkit/blob/main/reliability-lab/replay.html) (download and open locally)
+
+| 14 scenarios | 34 regression &amp; API tests | 140 repeated invariant checks |
 | :---: | :---: | :---: |
 | Offline failure simulation | Python 3.11 &amp; 3.12 CI passed | Per runtime |
 
