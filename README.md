@@ -19,7 +19,10 @@ A dependency-free Python fault-injection harness for agent tool calls: replay an
 | :---: | :---: | :---: |
 | Offline failure simulation | Python 3.11 &amp; 3.12 CI passed | Per runtime |
 
-All scenarios use synthetic, local transports, not live MCP or LLM providers. [Read verification details ↗](https://github.com/Nob1taaaa/ai-engineering-toolkit/tree/main/reliability-lab#what-is-measured)
+All scenarios use synthetic, local transports, not live MCP or LLM providers.
+
+**[Technical article: A timeout is not a failed transaction →](./articles/reliable-ai-tool-calls.md)**  
+A reproducible case study in retry safety, operation identity and uncertain tool outcomes. [Read verification details ↗](https://github.com/Nob1taaaa/ai-engineering-toolkit/tree/main/reliability-lab#what-is-measured)
 
 ---
 
