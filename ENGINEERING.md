@@ -1,6 +1,6 @@
 # Engineering case notes
 
-This is a guide to reviewing my selected public contributions. Every case links to its upstream PR so reviewers can inspect the actual changes, test instructions, limitations and current status. These are proposed changes under review, not claims of merged or production impact. Dates and status: December 25, 2026.
+This is a guide to reviewing my selected public contributions. Every case links to its upstream PR so reviewers can inspect the actual changes, test instructions, limitations and current status. The Anarlog successor PR #9308 merged into upstream main with explicit credit for my original contribution. Other cases remain proposed changes under review; none of these notes claim production impact. Dates and status: December 25, 2026.
 
 ## 01 — ClickHouse Loom: long-query retrieval
 
@@ -46,13 +46,13 @@ flowchart LR
 
 ## 03 — Anarlog: model pairing and catalog
 
-[Original app PR #9244](https://github.com/fastrepl/anarlog/pull/9244) · [Credited successor PR #9308](https://github.com/fastrepl/anarlog/pull/9308) · [Catalog PR #9](https://github.com/fastrepl/model-catalog/pull/9)
+[Original app PR #9244](https://github.com/fastrepl/anarlog/pull/9244) · [Merged credited successor PR #9308](https://github.com/fastrepl/anarlog/pull/9308) · [Catalog PR #9](https://github.com/fastrepl/model-catalog/pull/9)
 
 **Problem.** Introduce new transcription models without accidentally pairing a new live model with an older recorded fallback.
 
 **Approach.** Define model generation-specific pairing, preserve existing defaults and legacy entries, and validate changes through the catalog manifest build.
 
-**Evidence.** The catalog PR reports 21/21 npm tests and manifest validation/build. The successor app PR explicitly credits the original model support, generation pairing and tests to Nob1taaaa. It also adds other maintainers' work; I do not claim that independent work. Live-provider and full native app validation were not performed for the original contribution.
+**Evidence.** The catalog PR reports 21/21 npm tests and manifest validation/build. The successor app PR #9308 merged into main on December 25, 2026, and explicitly credits the original model support, generation pairing and tests to Nob1taaaa. It also adds other maintainers' work; I do not claim that independent work. The original PR #9244 and companion catalog PR #9 remain open, and release availability is not yet confirmed. Live-provider and full native app validation were not performed for the original contribution.
 
 ## Review principles
 
