@@ -31,7 +31,7 @@ A reproducible case study in retry safety, operation identity and uncertain tool
 ## 01 &nbsp; / &nbsp; Open-source engineering
 
 **Anarlog / Voice infrastructure** · **Merged upstream via [PR #9308 ↗](https://github.com/fastrepl/anarlog/pull/9308)**  
-_Added Gemini Transcribe 1 model support, generation-specific live/recorded pairing and regression coverage._ The merged successor explicitly credits my work from [original PR #9244](https://github.com/fastrepl/anarlog/pull/9244). [Companion catalog PR #9](https://github.com/fastrepl/model-catalog/pull/9) remains open; release availability is not yet confirmed.
+_Added Gemini Transcribe 1 model support, generation-specific live/recorded pairing and regression coverage._ The merged successor explicitly credits my work from [original PR #9244](https://github.com/fastrepl/anarlog/pull/9244). [Companion catalog PR #9](https://github.com/fastrepl/model-catalog/pull/9) remains open with both review findings resolved; 21/21 tests, schema validation and build passed. Release availability is not yet confirmed.
 
 **ClickHouse / Loom** · [Draft PR #6928 ↗](https://github.com/ClickHouse/loom/pull/6928)  
 _Bounded memory-search queries that preserve code anchors._
@@ -49,7 +49,7 @@ _Bounded concurrent ingestion with deterministic ordering and failure isolation.
 > [**Read the engineering case notes →**](./ENGINEERING.md)  
 > Problem, architecture diagrams, regression strategy, measured evidence and limitations.
 
-<sub>Status as of December 25, 2026: Anarlog successor #9308 merged into main; the original PR #9244, companion catalog PR #9 and other listed proposals are open or draft. Benchmarks use controlled fixtures, not production traffic. Selected work developed with AI assistance; see linked PRs for full verification and disclosures.</sub>
+<sub>Status as of December 25, 2026: Anarlog successor #9308 merged into main; the original PR #9244 was closed in favor of the merged successor; companion catalog PR #9 and other listed proposals are open or draft. Benchmarks use controlled fixtures, not production traffic. Selected work developed with AI assistance; see linked PRs for full verification and disclosures.</sub>
 
 ---
 
