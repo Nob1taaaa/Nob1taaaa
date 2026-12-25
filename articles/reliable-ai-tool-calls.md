@@ -69,6 +69,8 @@ Notice what the table does **not** measure: production latency, LLM intelligence
 
 ## 04 — Reproduce it in about a minute
 
+**Interactive workbench:** download [the standalone evidence replay](https://github.com/Nob1taaaa/ai-engineering-toolkit/blob/main/reliability-lab/replay.html) and open it in a browser, or run `python demo.py --serve` in the lab directory to execute each scenario again on localhost. The extended [CI verification](https://github.com/Nob1taaaa/ai-engineering-toolkit/actions/runs/51766199611) passed 34 tests on Python 3.11 and 3.12, plus exact replay regeneration and 140 repeated invariant checks per version. The workbench distinguishes recorded evidence from fresh local execution.
+
 Requires Python 3.11 or newer; no API keys, model downloads or dependencies.
 
 ```bash
