@@ -11,7 +11,7 @@ I build AI-enabled software with an interest in agent reliability, retrieval, de
 
 ## Featured project &nbsp; / &nbsp; Agent Reliability Lab
 
-**[Explore the runnable lab ↗](https://github.com/Nob1taaaa/ai-engineering-toolkit/tree/main/reliability-lab)** · [GitHub Actions ↗](https://github.com/Nob1taaaa/ai-engineering-toolkit/actions/runs/51764258619)
+**[Explore the runnable lab ↗](https://github.com/Nob1taaaa/ai-engineering-toolkit/tree/main/reliability-lab)** · [![Agent Reliability Lab CI](https://github.com/Nob1taaaa/ai-engineering-toolkit/actions/workflows/agent-reliability-lab.yml/badge.svg?branch=main)](https://github.com/Nob1taaaa/ai-engineering-toolkit/actions/workflows/agent-reliability-lab.yml) · [Verified main run ↗](https://github.com/Nob1taaaa/ai-engineering-toolkit/actions/runs/51764389085)
 
 A dependency-free Python fault-injection harness for agent tool calls: replay and deduplication, timeouts, cancellation, bounded retry, malformed responses, and uncertain side effects.
 
