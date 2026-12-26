@@ -46,6 +46,9 @@ _Bounded concurrent ingestion with deterministic ordering and failure isolation.
 
 - **3,314 → 2,237 ms** in a controlled loopback fixture with unchanged call count and peak concurrency. Real-model benchmark pending.
 
+**DVARA AI Gateway** · [PR #549 ↗](https://github.com/dvarahq/dvara-ai-gateway/pull/549) · Open, awaiting review  
+_Locale-independent A2A repository searches in Java._ Six failing regressions reproduced under Turkish locale; after the fix, 614 tests passed and one skipped across the requested Maven reactor. Hosted CI requires maintainer action; no merge claimed.
+
 **Technical proposals awaiting maintainer feedback** (not merged work):
 - [LiteLLM #61602](https://github.com/BerriAI/litellm/issues/61602) — capacity-aware routing and opt-in quota reserves.
 - [Pydantic AI #20058](https://github.com/pydantic/pydantic-ai/issues/20058) — prevent rejected tool calls from resurfacing in model history.
@@ -57,7 +60,7 @@ _Bounded concurrent ingestion with deterministic ordering and failure isolation.
 > [**Read the engineering case notes →**](./ENGINEERING.md)  
 > Problem, architecture diagrams, regression strategy, measured evidence and limitations.
 
-<sub>Status as of December 25, 2026: Anarlog successor #9308 merged into main; the original PR #9244 was closed in favor of the merged successor; companion catalog PR #9 and other listed proposals are open or draft. Benchmarks use controlled fixtures, not production traffic. Selected work developed with AI assistance; see linked PRs for full verification and disclosures.</sub>
+<sub>Status as of December 26, 2026: Anarlog successor #9308 merged into main; the original PR #9244 was closed in favor of the merged successor; companion catalog PR #9 and other listed proposals are open or draft. Benchmarks use controlled fixtures, not production traffic. Selected work developed with AI assistance; see linked PRs for full verification and disclosures.</sub>
 
 ---
 
