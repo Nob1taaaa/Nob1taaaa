@@ -8,7 +8,7 @@ Suppose an AI agent is asked to reserve two units of a product. It sends a tool 
 
 If the agent treats the absence of a response as proof that nothing happened, it may retry with a new operation and reserve two more units. That is not a language-model accuracy problem. It is a distributed-systems correctness problem.
 
-I built an offline [AI Agent Reliability Lab](https://github.com/Nob1taaaa/ai-engineering-toolkit/tree/main/reliability-lab) to make problems like this reproducible. The goal is to test the behavior surrounding an AI model, rather than rely on persuasive final text.
+I built an offline [AI Agent Reliability Lab](https://github.com/tashudev/ai-engineering-toolkit/tree/main/reliability-lab) to make problems like this reproducible. The goal is to test the behavior surrounding an AI model, rather than rely on persuasive final text.
 
 ## 01 — The dangerous window
 
@@ -61,7 +61,7 @@ This is the result of the checked-in local fixture, not a claim about any extern
 
 **The key invariant:** two handler attempts may correspond to only one business effect. For the lost acknowledgment fixture, each independent run left stock at eight units, not six.
 
-The [local verification report](https://github.com/Nob1taaaa/ai-engineering-toolkit/blob/main/reliability-lab/RESULTS.md) documents all 14 scenarios and 140 repeated invariant checks. The [GitHub Actions run](https://github.com/Nob1taaaa/ai-engineering-toolkit/actions/runs/51764258619) passed all 22 regression tests and the benchmark on Python 3.11 and 3.12.
+The [local verification report](https://github.com/tashudev/ai-engineering-toolkit/blob/main/reliability-lab/RESULTS.md) documents all 14 scenarios and 140 repeated invariant checks. The [GitHub Actions run](https://github.com/tashudev/ai-engineering-toolkit/actions/runs/51764258619) passed all 22 regression tests and the benchmark on Python 3.11 and 3.12.
 
 The other edge cases include invalid model actions, unknown tools, malformed arguments and results, conflicting call IDs, exception-message redaction, and an exhausted turn budget.
 
@@ -69,12 +69,12 @@ Notice what the table does **not** measure: production latency, LLM intelligence
 
 ## 04 — Reproduce it in about a minute
 
-**Interactive workbench:** download [the standalone evidence replay](https://github.com/Nob1taaaa/ai-engineering-toolkit/blob/main/reliability-lab/replay.html) and open it in a browser, or run `python demo.py --serve` in the lab directory to execute each scenario again on localhost. The extended [CI verification](https://github.com/Nob1taaaa/ai-engineering-toolkit/actions/runs/51766199611) passed 34 tests on Python 3.11 and 3.12, plus exact replay regeneration and 140 repeated invariant checks per version. The workbench distinguishes recorded evidence from fresh local execution.
+**Interactive workbench:** download [the standalone evidence replay](https://github.com/tashudev/ai-engineering-toolkit/blob/main/reliability-lab/replay.html) and open it in a browser, or run `python demo.py --serve` in the lab directory to execute each scenario again on localhost. The extended [CI verification](https://github.com/tashudev/ai-engineering-toolkit/actions/runs/51766199611) passed 34 tests on Python 3.11 and 3.12, plus exact replay regeneration and 140 repeated invariant checks per version. The workbench distinguishes recorded evidence from fresh local execution.
 
 Requires Python 3.11 or newer; no API keys, model downloads or dependencies.
 
 ```bash
-git clone https://github.com/Nob1taaaa/ai-engineering-toolkit.git
+git clone https://github.com/tashudev/ai-engineering-toolkit.git
 cd ai-engineering-toolkit/reliability-lab
 python -m unittest -v
 python agentlab.py
@@ -107,7 +107,7 @@ duplicate        attempts=1 effects=1 stock=8 last_tool_error=None
 tool_timeout     attempts=2 effects=0 stock=10 last_tool_error=tool_timeout
 ```
 
-For source-level review, start with [`Agent.run` and the simulated inventory](https://github.com/Nob1taaaa/ai-engineering-toolkit/blob/main/reliability-lab/agentlab.py), then read the [regressions](https://github.com/Nob1taaaa/ai-engineering-toolkit/blob/main/reliability-lab/test_agentlab.py). The commands and expected output are independent of a language model.
+For source-level review, start with [`Agent.run` and the simulated inventory](https://github.com/tashudev/ai-engineering-toolkit/blob/main/reliability-lab/agentlab.py), then read the [regressions](https://github.com/tashudev/ai-engineering-toolkit/blob/main/reliability-lab/test_agentlab.py). The commands and expected output are independent of a language model.
 
 ## 05 — What changes outside the lab?
 
@@ -121,6 +121,6 @@ What's next? Add a durable backend, test restart and crash windows, and compare 
 
 AI engineering is not only prompting the model to make the right tool call. It is ensuring that when the tool call fails, hangs, or repeats, the system still preserves its invariants.
 
-The project is [public and runnable](https://github.com/Nob1taaaa/ai-engineering-toolkit/tree/main/reliability-lab). I welcome focused feedback on the state machine, the failure scenarios and the test contracts.
+The project is [public and runnable](https://github.com/tashudev/ai-engineering-toolkit/tree/main/reliability-lab). I welcome focused feedback on the state machine, the failure scenarios and the test contracts.
 
 *Development and writing involved AI assistance. The reported evidence comes from reproducible synthetic fixtures and verified CI, not a live MCP server or production service.*
