@@ -7,6 +7,8 @@
 
 I build AI-enabled software with an interest in agent reliability, retrieval, developer tooling and testable systems.
 
+**[Follow @Nob1taaaa on GitHub](https://github.com/Nob1taaaa)** for reproducible AI-engineering experiments, practical agent-reliability tests, and open-source contribution updates.
+
 ---
 
 ## Featured project &nbsp; / &nbsp; Agent Reliability Lab
