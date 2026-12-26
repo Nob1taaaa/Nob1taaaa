@@ -46,6 +46,12 @@ _Bounded concurrent ingestion with deterministic ordering and failure isolation.
 
 - **3,314 → 2,237 ms** in a controlled loopback fixture with unchanged call count and peak concurrency. Real-model benchmark pending.
 
+**Technical proposals awaiting maintainer feedback** (not merged work):
+- [LiteLLM #61602](https://github.com/BerriAI/litellm/issues/61602) — capacity-aware routing and opt-in quota reserves.
+- [Pydantic AI #20058](https://github.com/pydantic/pydantic-ai/issues/20058) — prevent rejected tool calls from resurfacing in model history.
+- [Pydantic AI #20297](https://github.com/pydantic/pydantic-ai/issues/20297) — transcript responsiveness around delegated tool execution.
+- [Semantic Kernel #15129](https://github.com/microsoft/semantic-kernel/issues/15129) — bounded handling of mid-session MCP authorization failure.
+
 **More proposed fixes:** [System Design Primer · cache contract #1467](https://github.com/donnemartin/system-design-primer/pull/1467) · [cc-hooks · diagnostics redaction #25](https://github.com/basitalisandhu/cc-hooks/pull/25)
 
 > [**Read the engineering case notes →**](./ENGINEERING.md)  
@@ -68,17 +74,23 @@ Campus collaboration, events, study materials and student assistance.
 
 <sub>Application repositories are private; public demos are linked above.</sub>
 
-## 03 &nbsp; / &nbsp; Engineering resources
+## 03 &nbsp; / &nbsp; Research &amp; learning
+
+**Published research:** [Adaptive Hybrid Intelligence Framework for Proactive Cross-Border Fraud Detection in Electronic Transaction Ecosystems](https://www.jsiar.com/JSIAR-O-25-10250.html) · JSIAR, October 2025 · Co-author (second author).
+
+I am studying reliable AI systems through reproducible experiments: retrieval quality, structured outputs, model evaluation, failure recovery, and asynchronous API contracts. I keep the scope and limitations visible alongside any measured results.
+
+## 04 &nbsp; / &nbsp; Engineering resources
 
 - [**AI Engineering Toolkit**](https://github.com/tashudev/ai-engineering-toolkit) — model selection, architecture, evaluation and example recipes.
 - [**AI Engineering Interview Notes**](https://github.com/tashudev/ai-engineering-interview-notes) — visual notebooks on LLMs, agents and system design.
 
-## 04 &nbsp; / &nbsp; Technical focus
+## 05 &nbsp; / &nbsp; Technical focus
 
 `Python` &nbsp; `TypeScript` &nbsp; `React` &nbsp; `Node.js` &nbsp; `SQL`
 
 Tool calling · RAG · Structured outputs · Regression testing · Bounded concurrency · API contracts · CI · Reproducible evaluation
 
-Interested in AI infrastructure and reliable agent systems. Open to focused code review, engineering discussions and mentorship.
+Interested in AI infrastructure and reliable agent systems. Open to focused code review, engineering discussions, mentorship, and remote part-time AI/software engineering opportunities.
 
 <p align="center"><sub>BUILD THOUGHTFULLY &nbsp; / &nbsp; VERIFY BEHAVIOR &nbsp; / &nbsp; DOCUMENT EVIDENCE</sub></p>
