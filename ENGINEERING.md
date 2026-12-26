@@ -52,7 +52,7 @@ flowchart LR
 
 **Approach.** Define model generation-specific pairing, preserve existing defaults and legacy entries, and validate changes through the catalog manifest build.
 
-**Evidence.** The catalog PR's two source URL review findings were corrected and marked resolved on December 25; 21/21 npm tests, catalog validation (60 providers, 636 models) and manifest build passed after the correction. The successor app PR #9308 merged into main on December 25, 2026, and explicitly credits the original model support, generation pairing and tests to Nob1taaaa. It also adds other maintainers' work; I do not claim that independent work. The original PR #9244 is closed in favor of the merged successor; companion catalog PR #9 is open and release availability is not yet confirmed. Live-provider and full native app validation were not performed for the original contribution.
+**Evidence.** The catalog PR's two source URL review findings were corrected and marked resolved on December 25; 21/21 npm tests, catalog validation (60 providers, 636 models) and manifest build passed after the correction. The successor app PR #9308 merged into main on December 25, 2026, and explicitly credits the original model support, generation pairing and tests to my former GitHub username, Nob1taaaa (now [tashudev](https://github.com/tashudev)). It also adds other maintainers' work; I do not claim that independent work. The original PR #9244 is closed in favor of the merged successor; companion catalog PR #9 is open and release availability is not yet confirmed. Live-provider and full native app validation were not performed for the original contribution.
 
 ## Review principles
 
