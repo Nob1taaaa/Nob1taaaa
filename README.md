@@ -7,17 +7,17 @@
 
 I build AI-enabled software with an interest in agent reliability, retrieval, developer tooling and testable systems.
 
-**[Follow @Nob1taaaa on GitHub](https://github.com/Nob1taaaa)** for reproducible AI-engineering experiments, practical agent-reliability tests, and open-source contribution updates.
+**[Follow @tashudev on GitHub](https://github.com/tashudev)** for reproducible AI-engineering experiments, practical agent-reliability tests, and open-source contribution updates.
 
 ---
 
 ## Featured project &nbsp; / &nbsp; Agent Reliability Lab
 
-**[Explore the runnable lab ↗](https://github.com/Nob1taaaa/ai-engineering-toolkit/tree/main/reliability-lab)** · [![Agent Reliability Lab CI](https://github.com/Nob1taaaa/ai-engineering-toolkit/actions/workflows/agent-reliability-lab.yml/badge.svg?branch=main)](https://github.com/Nob1taaaa/ai-engineering-toolkit/actions/workflows/agent-reliability-lab.yml) · [Verified CI run ↗](https://github.com/Nob1taaaa/ai-engineering-toolkit/actions/runs/51766199611)
+**[Explore the runnable lab ↗](https://github.com/tashudev/ai-engineering-toolkit/tree/main/reliability-lab)** · [![Agent Reliability Lab CI](https://github.com/tashudev/ai-engineering-toolkit/actions/workflows/agent-reliability-lab.yml/badge.svg?branch=main)](https://github.com/tashudev/ai-engineering-toolkit/actions/workflows/agent-reliability-lab.yml) · [Verified CI run ↗](https://github.com/tashudev/ai-engineering-toolkit/actions/runs/51766199611)
 
 A dependency-free Python fault-injection harness for agent tool calls: replay and deduplication, timeouts, cancellation, bounded retry, malformed responses, and uncertain side effects.
 
-**[Interactive Incident Workbench →](https://github.com/Nob1taaaa/ai-engineering-toolkit/tree/main/reliability-lab#interactive-incident-workbench)** &nbsp;·&nbsp; [Standalone evidence replay HTML ↓](https://github.com/Nob1taaaa/ai-engineering-toolkit/blob/main/reliability-lab/replay.html) (download and open locally)
+**[Interactive Incident Workbench →](https://github.com/tashudev/ai-engineering-toolkit/tree/main/reliability-lab#interactive-incident-workbench)** &nbsp;·&nbsp; [Standalone evidence replay HTML ↓](https://github.com/tashudev/ai-engineering-toolkit/blob/main/reliability-lab/replay.html) (download and open locally)
 
 | 14 scenarios | 34 regression &amp; API tests | 140 repeated invariant checks |
 | :---: | :---: | :---: |
@@ -26,7 +26,7 @@ A dependency-free Python fault-injection harness for agent tool calls: replay an
 All scenarios use synthetic, local transports, not live MCP or LLM providers.
 
 **[Technical article: A timeout is not a failed transaction →](./articles/reliable-ai-tool-calls.md)**  
-A reproducible case study in retry safety, operation identity and uncertain tool outcomes. [Read verification details ↗](https://github.com/Nob1taaaa/ai-engineering-toolkit/tree/main/reliability-lab#what-is-measured)
+A reproducible case study in retry safety, operation identity and uncertain tool outcomes. [Read verification details ↗](https://github.com/tashudev/ai-engineering-toolkit/tree/main/reliability-lab#what-is-measured)
 
 ---
 
@@ -70,8 +70,8 @@ Campus collaboration, events, study materials and student assistance.
 
 ## 03 &nbsp; / &nbsp; Engineering resources
 
-- [**AI Engineering Toolkit**](https://github.com/Nob1taaaa/ai-engineering-toolkit) — model selection, architecture, evaluation and example recipes.
-- [**AI Engineering Interview Notes**](https://github.com/Nob1taaaa/ai-engineering-interview-notes) — visual notebooks on LLMs, agents and system design.
+- [**AI Engineering Toolkit**](https://github.com/tashudev/ai-engineering-toolkit) — model selection, architecture, evaluation and example recipes.
+- [**AI Engineering Interview Notes**](https://github.com/tashudev/ai-engineering-interview-notes) — visual notebooks on LLMs, agents and system design.
 
 ## 04 &nbsp; / &nbsp; Technical focus
 
